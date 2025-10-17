@@ -45,6 +45,8 @@
 5. Запустите скрипт:
    ```bash
    python yamusika.py
+
+## [Как получить токен Яндекс Музыки](https://github.com/MarshalX/yandex-music-api/discussions/513)
    ```
 
 ## 🎮 Использование
