@@ -46,7 +46,7 @@
    ```bash
    python yamusika.py
 
-## [Как получить токен Яндекс Музыки](https://github.com/MarshalX/yandex-music-api/discussions/513)
+## [Как получить токен Яндекс Музыки](https://github.com/MarshalX/yandex-music-api/discussions/513) (кликните)
    ```
 
 ## 🎮 Использование
